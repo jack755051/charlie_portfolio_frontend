@@ -357,8 +357,8 @@
     }
   ],
   "source": "provider",
-  "sourceFetchedAt": "2026-12-02T15:08:31.658Z",
-  "expiresAt": "2026-12-03T16:08:31.658Z",
+  "sourceFetchedAt": "2026-12-03T19:32:32.126Z",
+  "expiresAt": "2026-12-04T20:32:32.126Z",
   "isStale": false,
-  "version": 233
+  "version": 234
 }
