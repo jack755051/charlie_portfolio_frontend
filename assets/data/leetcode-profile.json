@@ -3,7 +3,7 @@
   "id": "leetcode:jack755051",
   "username": "jack755051",
   "totalSolved": 101,
-  "totalQuestions": 4137,
+  "totalQuestions": 4138,
   "easy": 78,
   "medium": 20,
   "hard": 3,
@@ -357,8 +357,8 @@
     }
   ],
   "source": "provider",
-  "sourceFetchedAt": "2026-12-08T06:07:18.887Z",
-  "expiresAt": "2026-12-09T07:07:18.887Z",
+  "sourceFetchedAt": "2026-12-09T03:45:55.882Z",
+  "expiresAt": "2026-12-10T04:45:55.882Z",
   "isStale": false,
-  "version": 238
+  "version": 239
 }
