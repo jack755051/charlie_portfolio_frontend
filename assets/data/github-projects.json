@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "source": "github",
-  "sourceFetchedAt": "2026-12-07T00:46:20.452Z",
+  "sourceFetchedAt": "2026-12-10T07:58:53.702Z",
   "isStale": false,
   "staleAt": null,
-  "version": 70,
+  "version": 71,
   "projects": [
     {
       "id": "charlie-ai-protocols",
