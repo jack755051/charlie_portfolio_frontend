@@ -12,14 +12,6 @@
   "hardPct": 0,
   "calendar": [
     [
-      "2025-12-21",
-      2
-    ],
-    [
-      "2025-12-22",
-      4
-    ],
-    [
       "2025-12-23",
       1
     ],
@@ -353,8 +345,8 @@
     }
   ],
   "source": "provider",
-  "sourceFetchedAt": "2026-12-20T21:39:14.850Z",
-  "expiresAt": "2026-12-21T22:39:14.850Z",
+  "sourceFetchedAt": "2026-12-22T00:38:46.137Z",
+  "expiresAt": "2026-12-23T01:38:46.137Z",
   "isStale": false,
-  "version": 251
+  "version": 252
 }
